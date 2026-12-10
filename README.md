@@ -33,7 +33,7 @@ A simulated manufacturer is struggling with delays, defects, waste and machine d
 5. Shift handover controls
 
 ## Dashboard
-![Dashboard](dashboard.png)
+![Dashboard](rajandashboard.png)
 
 ## Limitations
 - All data is simulated, so real data could change which problems rank highest
@@ -44,8 +44,8 @@ A simulated manufacturer is struggling with delays, defects, waste and machine d
 Microsoft Excel, Power BI
 
 ## Files
-- `[your-file-name].xlsx`: analysis workbook
-- `[your-file-name].pbix`: Power BI dashboard
+- `Rajan_Textile_Final_Corrected.xlsx`: analysis workbook
+- `rajan file .pbix`: Power BI dashboard
 
 ## Author
 Keerthika S | MBA (Operations & Finance), Coimbatore
